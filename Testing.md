@@ -4,14 +4,14 @@ To install xDebug, I would actually recommend that you have PHP installed throug
 
 But for anyone who is (somehow lazy since it's easier) to install brew and php through brew, an installation guide.
 
-### Windows (Binary)
+#### Windows (Binary)
 
 * For windows you can actually just [download](https://xdebug.org/download) the windows binary.
 * After that you want to paste the output of phpinfo(); into the input field (It has to be the html version)
 
 You can get this by just running a php file in the browser by using the less superior Xampp. Or you could use the built in php server.
 
-### macOS (Brew)
+#### MacOS (Brew)
 
 Brew should have PECL installed which you can use to install xDebug;
 
