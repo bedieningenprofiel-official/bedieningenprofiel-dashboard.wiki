@@ -13,7 +13,7 @@ You can get this by just running a php file in the browser by using the less sup
 
 #### MacOS (Brew)
 
-Brew should have PECL installed which you can use to install xDebug;
+Brew PHP should have PECL installed which you can use to install xDebug;
 
 `pecl install xdebug`
 
