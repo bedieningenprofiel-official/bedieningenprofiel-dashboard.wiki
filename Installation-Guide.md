@@ -30,6 +30,8 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Then you should be able to migrate the database
+Then you should be able to migrate the database.
 
 `php artisan migrate`
+
+Use `php artisan migrate:fresh --seed` to seed the database with fake data.
