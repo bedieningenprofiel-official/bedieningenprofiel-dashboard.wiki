@@ -1,6 +1,10 @@
+### What you need
+
 To install every package necessary, you need to install [PHP](https://php.net/), [Composer](https://getcomposer.org/) and [Node](https://nodejs.org) which includes npm.
 
 ***
+
+### Setup
 
 Next you need to run Composer and npm
 
