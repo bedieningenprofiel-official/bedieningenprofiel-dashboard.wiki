@@ -2,7 +2,7 @@
 
 To install xDebug, I would actually recommend that you have PHP installed through [Brew](). This skips unnecessary complications when trying to enable xDebug.
 
-But for anyone who is (somehow lazy since it's easier) to install brew and php through brew, an installation guide.
+But for anyone who is (somehow lazy since it's easier) to install php through brew, here is an installation guide.
 
 #### Windows (Binary)
 
