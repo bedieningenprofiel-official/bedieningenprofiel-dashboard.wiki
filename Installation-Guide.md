@@ -11,13 +11,13 @@ Next you need to run Composer and npm
 `composer install`
 `npm install`
 
-After that you'll need to generate an artisan key for the project which you can do by using
-
-`php artisan key:generate`
-
 After the key is generated, start by copying your .env.example to a .env file
 
 `cp .env.example .env`
+
+After that you'll need to generate an artisan key for the project which you can do by using
+
+`php artisan key:generate`
 
 Which after that you need to change your database settings. It should be fine to use whatever the example file contains:
 
